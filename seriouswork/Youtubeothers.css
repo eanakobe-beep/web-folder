@@ -1,0 +1,31 @@
+.header{
+    display: flex; flex-direction: row; position: fixed; left: 4px; right: 4px; height: 5em;
+    top: 0; align-content: space-between; background-color: rgb(240, 231, 231); z-index: 1;
+}
+.body{
+    padding-top: 6em; padding-left: 5em;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 5.6em; bottom: 3px; left: 4px;
+    width: 4.8em;
+    background-color: rgb(241, 238, 238);
+    justify-content: center;
+    align-content: space-between;
+    transition: 0.1s;
+}
+.search-bar{
+    display: inline-block;
+}
+.sidebar:hover{
+    background-color:  rgb(241, 238, 238);
+}
+.side-button{
+    border: none; background-color:  rgb(241, 238, 238);
+    height: 50px; width: 60px; font-size: 10px; font-family: Arial, Helvetica, sans-serif;
+}
+.side-button:hover{
+    background-color: rgb(211, 205, 205); 
+}

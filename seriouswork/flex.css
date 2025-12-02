@@ -1,0 +1,56 @@
+.flex1{
+    display: flex;
+    flex-direction: row;
+}
+.row1{
+    flex: 1;
+    background-color: rgb(133, 217, 245);
+}
+.row2{
+    flex: 100px; background-color: rgb(246, 134, 151);
+}
+.row3{
+    flex: 1; 
+    background-color:rgb(133, 217, 245) ;
+}
+.flex2{
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    justify-content: space-between;
+    height: 60px;
+    align-items: center;
+}
+.rowa{
+    height: 30px;
+    width: 100px;
+    background-color: lightpink;
+}
+.rowb{
+    height: 30px;
+    width: 100px;
+    background-color: lightblue;
+}
+.rowc{
+    height: 30px;
+    width: 100px;
+    background-color: lightpink;
+}
+.test{
+    display: flex;
+    flex-direction: row;
+    align-content: space-between;
+    align-items: center;
+}
+.v1.v2.v3{
+    height: 20px;
+    width: 40px;
+}
+.newicons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}

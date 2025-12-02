@@ -1,0 +1,37 @@
+.firsthead{
+    position: fixed; background-color: lightgray; color: rgb(10, 146, 191);
+        top: 0; left: 2px; right: 2px; ; z-index: 1; margin-bottom: 20px; text-align: center; padding-top: 15px; padding-bottom: 15px;
+        font-family: Georgia, 'Times New Roman', Times, serif; display: flex; flex-direction: row; align-content: space-between;
+        font-size: 20px; font-weight: bold; 
+}
+.image{
+    height: 60px; width: 70px; border-radius: 50%; margin-left: 30px; margin-right: 13px;
+}
+.imageandname{
+    display:flex; flex-direction: row; margin-right: 40px;
+}
+.name.add.message{
+    display: inline-block;
+}
+.addandmessage{
+display: flex; flex-direction: row; margin-left: 43%; font-size: 13px; align-content: space-between;
+}
+.tshirt{
+    width: 400px; height: 490px;
+    display: flex; flex-direction: column; align-items: center; margin-top: 20px; margin-bottom: 0;
+}
+.imageandcat{
+     width: 300px; height: 200px; position: relative; border: 1px solid black;
+}
+.shirt{
+    height: 100%; width: 100%;
+}
+.off{
+    position: absolute; top: 10px; right: 10px; font-size: 16px; background-color: black; color: white;
+    padding: 6px;
+}
+.addcart{
+    display: inline-block; font-family: Arial, Helvetica, sans-serif; font-size: 14px;
+    border: 1px solid black; background-color: white; padding-left: 10px; padding-right: 10px;
+    padding-top: 5px; padding-bottom: 5px; color: rgb(60, 55, 55); margin-top: 10px; cursor: pointer;
+}

@@ -1,0 +1,195 @@
+.subscribe-button{
+    background-color: rgba(153, 5, 5, 0.836); color: white; width: 80px; height: 35px; margin-right: 10px; border: none;
+    cursor: pointer; transition: opacity 0.3s;
+}
+.join-button{
+    background-color: white; color: rgb(69, 133, 250); width: 60px; height: 35px; border: solid; border-radius: 3px; 
+    border-color: rgb(69, 133, 250); border-width: 1px; cursor: pointer; transition: background-color 0.3s;
+}
+.Twitter-button{
+    background-color: rgb(69, 133, 250);; color: white; width: 70px; height: 30px; border-radius: 15px; margin-left: 10px;
+    font-weight: bold; border: none; cursor: pointer; transition: box-shadow 0.2s;
+}
+.subscribe-button:hover{
+    opacity: 0.8;
+}
+.subscribe-button:active{
+    opacity: 0.3;
+}
+.join-button:hover{
+    background-color: rgb(69, 133, 250); color: white;
+}
+.Link{
+    color: rgb(110, 248, 241);
+}
+#Nike{
+font-style: normal; font-weight: bolder; font-size: 1.5em; font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+#Stock{
+    color: rgb(19, 148, 19); font-family: Georgia, 'Times New Roman', Times, serif; font-size: 30px; font-weight: bold;
+}
+.Add{
+    background-color: rgb(241, 241, 21); width: 120px; height: 30px; margin-right: 10px; border: none; border-radius: 18px;
+}
+    .Buy{
+        background-color: rgba(228, 141, 41, 0.747); width: 120px; height: 30px; border: none; border-radius: 18px;
+    }
+    .free{
+        font-family: Arial, Helvetica, sans-serif; font-size: 1em;
+    }
+    .Twitter-button:hover{
+        box-shadow: 5px 5px rgba(0, 0, 0, 0.14)
+    }
+    .Background{
+        background-color: black; color: white; padding-top: 8px; padding-bottom: 8px; padding-left: 8px; padding-right: 8px; border: none;
+         margin-top: 10px; margin-bottom: 20px; margin-right: 8px; border-radius: 2px;
+    }
+    .Cart{
+        background-color: rgb(231, 231, 34); padding-left: 30px; padding-right: 30px; padding-top: 8px; padding-bottom: 8px; border-radius: 15px; margin-top: 10px;
+        margin-bottom: 20px; margin-right: 8px; border: none;
+    }
+    .Sign{
+        background-color: green; color: white; padding: 10px 15px 10px 15px; margin-top: 10px; margin-bottom: 20px; margin-right: 8px; border: none; border-radius: 2px;
+
+    }
+    .Get{
+        background-color: rgb(121, 82, 179); color: white; padding: 10px 15px 10px 15px; border: none; border-radius: 2px; margin-top: 10px; margin-bottom: 20px;
+        margin-right: 8px;
+    }
+    .Download{
+        background-color: white; padding: 10px 15px 10px 15px; border: solid; border-radius: 2px; margin-top: 10px; margin-bottom: 20px;
+        margin-right: 8px; margin-left: 2px; border-width: 1px
+    }
+    .Apply{
+        background-color: rgb(10, 102, 194);; color: white; padding: 10px 15px 10px 15px; border: none; border-radius: 20px; margin-top: 10px; margin-bottom: 20px;
+        margin-right: 8px; margin-left: 2px;
+    }
+    .Save{
+        background-color: white; color: rgb(10, 102, 194); border: solid; border-width: 1px; padding: 10px 15px 10px 15px; margin-top: 10px; margin-bottom: 20px;
+        margin-right: 8px; margin-left: 2px; border-radius: 20px;
+    }
+    #Tahoma{
+        font-family: Tahoma; font-weight: bolder; font-size: 30px;
+    }
+    #Arial-bold{
+        font-family: Arial; font-weight: bold; font-size: 30px; text-align: left; line-height: 15px;
+    }
+    #Sales{
+        font-weight: 100; color: rgb(235, 55, 55); font-style: italic; font-size: 10px; text-align: left;
+    }
+    #verdana{
+        font-family: verdana; font-size: 13px; width: 30%;
+    }
+    #Get-started{
+        padding: 10px; border: none; background-color: rgb(16, 145, 16); color: white; margin-top: 10px;
+        cursor: pointer; transform-style: preserve-3d; transition: transform 0.1s;
+    }
+    #Get-started:active{
+        transform: translateZ(-5px) scale(0.7); box-shadow: 0 5px 10px rgba(0, 0, 0, 0.8);
+    }
+    #Shopping{
+        font-family: Arial; font-weight: bold; font-size: 27px; width: 30%;
+    }
+    #You{
+        font-family: Arial; font-weight: bold; font-size: 10px; width: 30%;
+    }
+    #Learn{
+        font-family: Arial; font-size: 8px; color: rgb(62, 109, 236); width: 30%;
+    }
+    #Center{
+        text-align: center; width: 40%;
+    }
+    #freecode{
+        font-family: arial; font-weight: bold; font-size: 20px; width: 46%;
+    }
+    #at{
+        color: rgba(141, 137, 137, 0.521);
+    }
+    #web{
+        font-family: arial; font-size: 15px; width: 46%;
+    }
+    #here{
+        font-family: arial; font-size: 15px; width: 46%;
+    }
+    #chp{
+        color: rgba(35, 193, 233, 0.904);
+    }
+.Pagination ul{
+    display: flex; list-style: none; padding: none; justify-content: center; margin: 0; width: 40%;
+}
+.Pagination li{
+    margin-left: 10px;
+}
+.Pagination a{
+    text-decoration: none; padding: 5px; cursor: pointer; border-color: black; color: black;
+}
+.border{
+    border: solid; border-width: border-color: black; border-width: 1px; font-weight: bold;
+}
+.input{
+    margin-bottom: 10px; display: block; margin-top: 10px;
+}
+.customer{
+    display: inline-block; width: 30%; font-family: Arial, Helvetica, sans-serif; 
+}
+.button{
+    display: inline-block; margin-left: 15px; 
+}
+.google-logo{
+    display: block; margin-bottom: 15px; margin-left: 15%;
+}
+.google-search{
+    padding-right: 50%; padding-left: 10px; padding-bottom: 10px; padding-top: 10px; margin-bottom: 30px;
+}
+.button:hover{
+    cursor: pointer;
+}
+.answer{
+    display: inline-block;
+}
+.phase1{
+    width: 30%; display: inline-block; border: solid; border-width: 1px; color: blue; margin-top:; margin-bottom: 15px;
+}
+.firstname{
+    padding: 5px; display: inline-block; margin-right: 10px; padding-right: 10px; margin-top: 15px; margin-bottom: 15px;
+    margin-left: 10px;
+}
+.secondname{
+    display: inline; padding: 5px; padding-right: 15px; margin-bottom: 15px;
+}
+.email{
+    width: 90%; padding: 5px; display: block; margin-bottom: 15px; margin-left: 10px;
+}
+.signup{
+    width: 90%; background-color: rgba(38, 14, 170, 0.808); margin-bottom: 15px;
+    height: 35px; border-radius: 6px; margin-left: 10px; cursor: pointer;
+}
+.phase2{
+    display: inline-block; width: 30%; border: solid; border-width: 1px; color: black; margin-bottom: 15px;
+    margin-left: 40px; vertical-align: top;
+}
+.ride{
+    font-weight: bolder; font-family: Times New Roman; margin-top: 10px; font-size: 30px; 
+    margin-bottom: 30px; margin-left: 15px;
+}
+.departure{
+    width: 90%; padding: 10px; margin-bottom: 10px; margin-left: 10px;
+}
+.alignment{
+    width: 90%; padding: 10px; margin-bottom: 20px; margin-left: 10px;
+}
+.button1{
+    margin-left: 5px; margin-right: 15px; margin-bottom: 10px;
+    height: 30px; background-color: black; color: white; border: none; width: 150px;
+    cursor: pointer;
+}
+.button2{
+    height: 30px; border: solid; border-width: 1px; width: 110px; cursor: pointer;
+}
+.red{
+    height: 50px; width: 50px; background-color: red; margin-bottom: 20px;
+}
+.green{
+    height: 50px; width: 50px; background-color: green; border-radius: 25px;
+}

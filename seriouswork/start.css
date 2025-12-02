@@ -1,0 +1,303 @@
+.All{
+    font-family: Arial; width: 50%; text-align: center;
+}
+.New{
+    color: rgba(255, 102, 0, 0.856); font-size: 1em;
+}
+.MacBook{
+    font-size: 2em; margin-top: 0em;
+}
+.Supercharged{
+    font-size: 3em; margin-top: 0em;
+}
+.From{
+    font-size: 1.5em; color: grey; margin-top: 0em;
+}
+.Buy{
+    background-color: rgba(0, 132, 255, 0.89); color: white; height: 1.5em; width: 4em; border-radius: 0.8em;
+    border-width: 0em;
+}
+.Seconddivision{
+    text-align: left; width: 31%; font-size: arial;
+}
+.Talking{
+    font-size: 2em; font-weight: bold; word-spacing: 15px;
+    margin-bottom: 0em;
+}
+.colour{
+    color: gray; font-size: 1em; margin-top: 0em;
+}
+.View{
+    margin-bottom: 4em;
+}
+.Marques{
+    margin-bottom: 3em;
+}
+.Talkingtech{
+    margin-bottom: 10em; margin-top: 0em; font-size: 1em; word-spacing: 10px;
+}
+.Firstfooter{
+    color: white; background-color: rgba(212, 57, 57, 0.904); width: 100%;
+    text-align: center; padding-top: 1em; padding-bottom: 1em; 
+}
+.Searchbox1{
+    width: 40%; border-width: 1em; border-color: tomato; border: 3px;
+
+}
+.Search{
+    width: 90%; height: 3em; border-radius: 1.5em; border-width: 0em;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); vertical-align: middle;
+}
+.Searchbox2{
+    width: 40%; font-family: arial; vertical-align: middle; border: 4px;
+}
+.Email{
+    margin-bottom: 0em;
+}
+.Text{
+    width: 90%; height: 2em; border-radius: 0.4em; margin-top: 0em;
+}
+.Agree{
+    background-color: rgb(61, 61, 241); color: white; width: 90%; height: 4em; border: 0em; border-radius: 1.8em;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+.Catsection{
+    width: 50%; margin-top: 3em; vertical-align: top; font-family: 'Times New Roman', Times, serif;
+}
+.Thumbanaildiv{
+    display: inline-block; vertical-align: middle;
+}
+.Thumbanail{
+    width: 3.5em; height: 3em; border-radius: 1.5em;}
+.What{
+    display: inline-block; vertical-align: middle; margin-left: 10px;
+}
+.Tweets{
+    background-color: rgb(64, 64, 222); color: white; border-width: 0em; width: 5em; height: 2em; border-radius: 1em;
+    display: inline-block;
+}
+.Tweetsdiv{
+    display: inline-block; margin-left: 6em; vertical-align: middle;
+}
+.Logo{
+    margin-left: 40%;
+}
+.URL{
+    width: 80%; margin-left: 10%; height: 3em; border-radius: 1.4em; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    display: block; border-width: 0em; margin-bottom: 2em; padding-left: 20px;
+}
+.Googlesearch{
+   display: inline-block; margin-left: 39%; margin-right: 66px;
+    background-color: rgb(244, 240, 240); font-weight: bold;
+    padding-left: 20px; padding-right: 20px;
+}
+.Lucky{
+    display: inline-block; background-color: rgb(244, 240, 240); font-weight: bold;
+    padding-left: 20px; padding-right: 20px;
+}
+.Emptyborder{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.Logo1{
+    height: 8em; width: 17em;
+}
+.grid-structure{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 10px;
+    margin-top: 4em;
+    margin-bottom: 3em;
+}
+.lightblue{
+    color: white; background-color: rgb(98, 203, 238); height: 8em;
+}
+.lightpink{
+    color: white; background-color: lightpink; height: 8em;
+}
+.body{
+    padding-bottom: 10em;
+}
+.youtube-video{
+    width: 20em;
+    font-family: 'Times New Roman', Times, serif;
+    display: inline-block;
+}
+.thumbanail4{
+    width: 20em; height: 12em;
+    object-fit: fill;
+    margin-bottom: 10px;
+}
+.grid-structure1{
+    display: grid;
+    grid-template-columns: 4em 1fr;
+    column-gap: 3px;
+}
+.profile-pic{
+    height: 2.5em; width: 3em;
+    border-radius: 1.2em;
+}
+.video-title{
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+.name{
+    margin-top: 10px;
+    font-size: 10px;
+    color: rgb(118, 115, 115);
+}
+.viewers{
+    margin-top: 7px;
+    font-size: 10px;
+    color: rgb(118, 115, 115);
+}
+.whole-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 1px;
+    row-gap: 4em;
+}
+.facebook{
+    width: 15em;
+    margin-top: 5em;
+}
+.oliver-thumbanail{
+    width: 13em;
+    height: 10em;
+    margin-bottom: 6px;
+
+}
+.oliver{
+    font-family: Arial, Helvetica, sans-serif; font-size: 17px; font-weight: bold; margin-top: 0; margin-bottom: 2px;
+}
+.facebook-grid{
+    display: grid;
+    grid-template-columns: 4em 1fr;
+    grid-column: 6px;
+}
+.oliver-profile{
+    width: 3em; height: 2.5em;
+    border-radius: 1.3em;
+    margin-top: 0;
+
+}
+.mutual{
+    font-size: 15px; color: rgb(152, 143, 143); margin-top: 9px;
+}
+.friend{
+    background-color: rgb(62, 62, 239); color: white; border: 0;
+    padding: 10px; margin-top: 6px; width: 10em;
+}
+.full-facebook{
+    display: grid;
+    grid-template-columns: 14em 14em 14em;
+    column-gap: 3px;
+}
+.flexa{
+    display: flex;
+    background-color: rgb(180, 58, 180);
+    justify-content: space-between;
+    align-items: center;
+    height: 55px;
+    margin-top: 10px;
+    font-style: normal;
+    font-family: Georgia, 'Times New Roman', Times, serif; margin-top: 30px; margin-bottom: 30px;
+}
+.rowa{
+    width: 100px;
+    margin-left: 15px;
+    color: white;
+}
+
+.rowb{
+    height: 40px;
+   
+}
+.searchme{
+  border-radius: 15px;
+ height: 30px;
+ margin-bottom: 0;
+ width: 500px;
+ padding-left: 15px;
+}
+
+    
+.rowc{
+    margin-right: 10px;
+    padding: 7px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    color: white;
+}
+.work1{
+    width: 400px;
+    display: inline-block;
+    border: solid black 1px;
+    margin-top: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 120px;
+    font-weight: bold; 
+}
+.flexb{
+display: flex;
+flex-direction: row;
+justify-content: space-between; margin-top: 10px;
+}
+.rowe{
+    background-color: rgb(58, 75, 231);
+    padding-left: 12px; padding-right: 12px; border-radius: 13px; padding-top: 4px; padding-bottom: 4px;
+    color: white; font-family: 'Times New Roman', Times, serif;
+    font-size: 16px; font-weight: bold; border: none; margin-right: 16px; 
+}
+.flexc{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; margin-top: 10px;
+}
+.flexd{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    margin-top: 10px;
+}
+.rowd{
+    margin-left: 10px;
+    color: rgb(53, 52, 52);
+}
+.work2{
+    width: 600px;
+    height: 170px;
+    margin-top: 30px;
+}
+.flexK, .flexL, .flexM{
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
+.image{
+    height: 60px; width: 75px; margin-left: 10px;
+}
+.pic{
+    height: 50px; width: 60px; border-radius: 30px;
+}
+.writeup{
+    font-family: Arial, Helvetica, sans-serif; font-weight: bold;
+}
+.para{
+    color: rgb(165, 159, 159);
+    margin-top: 0;
+}
+.follow1{
+    padding: 10px; background-color:  rgb(7, 130, 245); color: white; border: none; display: inline-block; height: 20px;
+    margin-left: 13em; border-radius: 5px; cursor: pointer;
+}
+.follow2{
+    padding: 10px; background-color: rgb(7, 130, 245) ; color: white; border: none; display: inline-block; height: 20px;
+    margin-left: 11.6em; border-radius: 5px; cursor: pointer;
+}
+.follow3{
+    padding: 10px; background-color:  rgb(7, 130, 245); color: white; border: none; display: inline-block; height: 20px;
+    margin-left: 9.9em; border-radius: 5px; cursor: pointer;
+}
